@@ -34,6 +34,34 @@ export const projects = [
     githubUrl: '',
   },
   {
+    id: 'museum-of-us',
+    name: 'Museum of Us',
+    description:
+      'An immersive 3D interactive anniversary experience built with React and Three.js, featuring explorable virtual museum environments, animated 3D characters, interactive storytelling, touch-based movement, and personalized memories brought to life.',
+    stack: [
+      'React.js',
+      'Three.js',
+      '@react-three/fiber',
+      'GSAP',
+      'Framer Motion',
+    ],
+    image: '/images/museum-of-us.png',
+    imageAlt: 'Museum of Us immersive 3D virtual museum experience',
+    liveUrl: '',
+    githubUrl: '',
+  },
+  {
+    id: 'fruit-cart',
+    name: 'Fruit Cart',
+    description:
+      'A full-stack online fruit shopping platform built with the MERN stack, featuring product browsing, shopping cart management, secure user authentication, order processing, image uploads, and an admin dashboard for managing products and orders.',
+    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'CSS'],
+    image: '/images/fruit-cart.png',
+    imageAlt: 'Fruit Cart online fruit shopping application interface',
+    liveUrl: '',
+    githubUrl: '',
+  },
+  {
     id: 'gym-tracking',
     name: 'Gym Tracking System',
     description:
